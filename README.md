@@ -77,10 +77,6 @@ bun run lint
 bun run format
 ```
 
-Local and preview site environments stay public. Production requires
-`NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`, `CLERK_SECRET_KEY`, `GATES_ORG_ID`, and
-`GATES_APP_ID=cairn` for the fleet gate configuration.
-
 Start with the [architecture guide](https://cairn.uptonm.dev/docs/architecture)
 for the dependency order, the
 [benchmarks](https://cairn.uptonm.dev/docs/benchmarks) for reproducible storage
